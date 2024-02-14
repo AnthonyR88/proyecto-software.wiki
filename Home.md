@@ -1,7 +1,7 @@
-Welcome to the proyecto-software wiki!
-
 ### Proyecto Final De Práctica De Ingeniería II
 
-| Integrantes | Correo |
-| --- | --- |
-| Dato 1 | Dato 2 |
+| Integrantes | Correo | Rol |
+| --- | --- | --- |
+| Anthony Nelson Ruiz Chaparro | anthonnyruiz082003@gmail.com | Administrador |
+| Andrés Felipe Vanegas Ávila | avanegasa@ucentral.edu.co | Administrador |
+| Giovanny Alexander Briceño Riveros | [vinni9@gmail.com](mailto:vinni9@gmail.com) | Asesor |
