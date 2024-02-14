@@ -1,12 +1,10 @@
 #### Modelo Conceptual
 
 - [Enunciado del proyecto](#enunciado-del-proyecto)
-- [Instalación](#instalación)
-- [Uso](#uso)
-- [Contribución](#contribución)
-- [Licencia](#licencia)
+- [Modelo conceptual](#Modelo-conceptual)
 
-## Inicio
+
+#### Análisis
 
 ¡Bienvenido a mi repositorio!
 
