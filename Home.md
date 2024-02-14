@@ -1,4 +1,4 @@
-# Proyecto Final De Práctica De Ingeniería II
+# Proyecto Final De Ingeniería De Software II
 
 | **Integrantes** | **Correo** | **Rol** |
 | --- | --- | --- |
