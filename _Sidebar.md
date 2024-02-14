@@ -6,7 +6,9 @@
 
 #### Análisis
 
-¡Bienvenido a mi repositorio!
+- [Requerimientos](#Requerimientos)
+- [Casos de uso](#Casos-de-uso)
+- [Historias de usuario](#Historias-de-usuario)
 
 ## Instalación
 
