@@ -1,6 +1,6 @@
 # Proyecto Final De Práctica De Ingeniería II
 
-| Integrantes | Correo | Rol |
+| **Integrantes** | **Correo** | **Rol** |
 | --- | --- | --- |
 | Anthony Nelson Ruiz Chaparro | anthonnyruiz082003@gmail.com | Administrador |
 | Andrés Felipe Vanegas Ávila | avanegasa@ucentral.edu.co | Administrador |
