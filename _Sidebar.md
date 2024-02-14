@@ -10,9 +10,9 @@
 - [Casos de uso](#Casos-de-uso)
 - [Historias de usuario](#Historias-de-usuario)
 
-## Instalación
+## Diseño UML de la solución
 
-Para instalar este proyecto, sigue estos pasos...
+- [Diseño UML de la solución](#Diseño-UML-de-la-solucion)
 
 ## Uso
 
