@@ -1,6 +1,6 @@
 #### Modelo Conceptual
 
-- [Enunciadodelproyecto](#enunciado del pryecto)
+- [Enunciado-del-proyecto](#enunciado-del-proyecto)
 - [Instalación](#instalación)
 - [Uso](#uso)
 - [Contribución](#contribución)
