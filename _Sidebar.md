@@ -1,4 +1,4 @@
-# Mi Repositorio
+## Modelo Conceptual
 
 - [Inicio](#inicio)
 - [Instalación](#instalación)
