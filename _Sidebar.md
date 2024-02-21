@@ -1,7 +1,7 @@
 #### Modelo Conceptual
 
 - [Enunciado del proyecto](https://github.com/AnthonyR88/proyecto-software/wiki/Enunciado-Del-Proyecto)
-- [Modelo conceptual](#Modelo-conceptual)
+- [Modelo conceptual](https://github.com/AnthonyR88/proyecto-software/wiki/Enunciado-Del-Proyecto)
 
 ----
 #### Análisis
