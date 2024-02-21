@@ -1,0 +1,1 @@
+A día de hoy los equipos ,los hinchas y todas las personas que consumen el futbol colombiano se encuentran inconformes con el planteamiento del campeonato no es el mas atractivo y deseado por los consumidores y participantes 
