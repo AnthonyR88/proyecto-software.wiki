@@ -6,7 +6,7 @@ Cuando un participante desee saber el cronograma de juego del campeonato en este
 
 con esta información, la liga Colombiana quisiera un sistema donde se cree un campeonato donde se otorgue la siguiente información:
 
-1.tabla de posiciones
-2.resultados de partidos
+1.tabla de posiciones                                                                                                                                          
+2.resultados de partidos                                                                                                                                          
 3.cornograma del campeonato
 
