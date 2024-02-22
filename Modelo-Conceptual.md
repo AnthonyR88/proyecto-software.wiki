@@ -1,3 +1,6 @@
+![Model Conceptual](https://github.com/AnthonyR88/proyecto-software/assets/107660153/72d13bb2-ffbb-4b40-8ecf-3da4dfc29ed9)
+
+
 Hola, aquí irá el modelo conceptual del proyecto
 
 | **Concepto** | **Descripción** | **Observaciones** |
