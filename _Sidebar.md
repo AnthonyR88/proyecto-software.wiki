@@ -7,7 +7,7 @@
 #### Análisis
 
 - [Requerimientos](https://github.com/AnthonyR88/proyecto-software/wiki/Requerimientos)
-- [Casos de uso](#Casos-de-uso)
+- [Casos de uso](https://github.com/AnthonyR88/proyecto-software/wiki/Casos-De-Uso)
 - [Historias de usuario](#Historias-de-usuario)
 ----
 #### Diseño UML de la solución
