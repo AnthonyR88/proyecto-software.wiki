@@ -6,7 +6,7 @@
 ----
 #### Análisis
 
-- [Requerimientos](#Requerimientos)
+- [Requerimientos](https://github.com/AnthonyR88/proyecto-software/wiki/Requerimientos)
 - [Casos de uso](#Casos-de-uso)
 - [Historias de usuario](#Historias-de-usuario)
 ----
