@@ -2,11 +2,11 @@ A continuación se listan las historias de usuario derivadas de los requerimient
 
 | **Código** | **Nombre** | **Descripción** | **Responsable** |
 | --- | --- | --- | --- |
-| HU01 | Interfaz De Inicio | Descrip ... | @AnthonyR88 |
-| HU02 | Interfaz De Inicio | Descrip ... | @Vanegasv |
-| HU03 | Interfaz De Inicio | Descrip ... | @AnthonyR88 |
-| HU04 | Interfaz De Inicio | Descrip ... | @Vanegasv |
-| HU05 | Interfaz De Inicio | Descrip ... | @AnthonyR88 |
-| HU06 | Interfaz De Inicio | Descrip ... | @Vanegasv |
-| HU07 | Interfaz De Inicio | Descrip ... | @AnthonyR88 |
-| HU08 | Interfaz De Inicio | Descrip ... | @Vanegasv |
+| [HU01](#Hola) | Interfaz De Inicio | Descrip ... | @AnthonyR88 |
+| [HU02](#Hola) | Interfaz De Inicio | Descrip ... | @Vanegasv |
+| [HU03](#Hola) | Interfaz De Inicio | Descrip ... | @AnthonyR88 |
+| [HU04](#Hola) | Interfaz De Inicio | Descrip ... | @Vanegasv |
+| [HU05](#Hola) | Interfaz De Inicio | Descrip ... | @AnthonyR88 |
+| [HU06](#Hola) | Interfaz De Inicio | Descrip ... | @Vanegasv |
+| [HU07](#Hola) | Interfaz De Inicio | Descrip ... | @AnthonyR88 |
+| [HU08](#Hola) | Interfaz De Inicio | Descrip ... | @Vanegasv |
