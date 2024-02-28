@@ -1,4 +1,4 @@
-# Requerimientos No Funcionales
+# Requerimientos Funcionales
 | **Código** | **Descripción** | **Rol** | **Usuario Funcional** |
 | --- | --- | --- | --- |
 | RQ-01| El Administrador debe iniciar sesión en el aplicativo por medio de un usuario y una contraseña para realizar cualquier gestión sobre el aplicativo. El administrador debe poder finalizar su sesión de forma manual, además, en caso de un tiempo determinado de inactividad se debe finalizar la sesión de forma automática | Administrador | @AnthonyR88 |
