@@ -2,7 +2,7 @@ A continuación se listan las historias de usuario derivadas de los requerimient
 
 | **Código** | **Nombre** | **Descripción** | **Responsable** |
 | --- | --- | --- | --- |
-| [HU01](#Hola) | Menú De Inicio | Como usuario deseo ver en el menú principal del aplicativo todas las opciones disponibles para consultar las fechas jugadas y pendientes, además de la tabla de posiciones para un campeonato especifico. Me gustaría ver un apartado de la información general de la liga | @AnthonyR88 |
+| [HU01](https://github.com/AnthonyR88/proyecto-software/wiki/HU01) | Menú De Inicio | Como usuario deseo ver en el menú principal del aplicativo todas las opciones disponibles para consultar las fechas jugadas y pendientes, además de la tabla de posiciones para un campeonato especifico. Me gustaría ver un apartado de la información general de la liga | @AnthonyR88 |
 | [HU02](#Hola) | Formulario de jugadores | yo como administrador o capitán del equipo debe poder registrar a los jugadores de los equipos  que van a participar en el campeonato por medio de una pestaña en la cual se va encontrar un formulario a llenar con la información de cada jugador. | @Vanegasv |
 | [HU03](#Hola) | Inicio De Sesión | Yo como administrador o capitán de equipo quiero una pantalla simple con 2 campos (Usuario y Contraseña) que me permita iniciar sesión de forma sencilla al aplicativo. | @AnthonyR88 |
 | [HU04](#Hola) | Finalización De Sesión Abierta | Yo como administrador o capitán de equipo quiero que se finalice la sesión abierta de forma automática con un tiempo especifico, de esta forma evitar dejar abierto el aplicativo. | @AnthonyR88 |
