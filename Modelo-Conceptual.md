@@ -1,5 +1,5 @@
 ## Autor: Anthony Nelson Ruiz Chaparro
-![Model Conceptual](https://github.com/AnthonyR88/proyecto-software/assets/107660153/72d13bb2-ffbb-4b40-8ecf-3da4dfc29ed9)
+![Diagrama sin título drawio](https://github.com/AnthonyR88/proyecto-software/assets/107660153/6a835d35-9604-4f8e-89e7-74700bb2cc7e)
 
 ## Autor: Andrés Felipe Vanegas Ávila
 ![class-diagram](https://github.com/AnthonyR88/proyecto-software/assets/107660153/17850667-09ef-4423-bc14-c548b4b8545f)
