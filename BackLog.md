@@ -17,6 +17,7 @@
 
 ## Historia De Usuario De Referencia
 | **HU** | HU02 |
+| --- | --- |
 | **Nombre** | Formulario de jugadores | 
 | **Diseño** | Para el diseño de la pantalla web se tiene un tiempo estimado de 2 días. |
 | **Implementación** | Para la implementación en código de página Web se tiene un tiempo estimando de 3 días. |
