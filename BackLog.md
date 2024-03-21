@@ -1,1 +1,78 @@
-Hola
+| **HU** | **Nombre** | **Dificultad** |
+| --- | --- | --- |
+| HU01 | Menú De Inicio | 3 |
+| HU02 | Formulario de jugadores | 8 |
+| HU03 | Inicio De Sesión | 5 |
+| HU04 | Finalización De Sesión Abierta | 1 |
+| HU05 | Tabla De Posiciones | 13 |
+| HU06 | Lista De Partidos | 5 |
+| HU07 | Proceso De Campeonato | 21 |
+| HU08 | Datos De Partidos | 8 |
+| HU09 | Creación De Equipos | 8 |
+| HU10 | Actualización De Equipos | 5 |
+| HU11 | Inactivación De Equipos | 3 |
+| HU12 | Creación De Estadios | 8 |
+| HU13 | Actualización De Estadios | 5 |
+| HU14 | Eliminación De Estadios | 3 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
