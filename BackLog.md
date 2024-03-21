@@ -16,6 +16,9 @@
 | HU14 | Eliminación De Estadios | 3 |
 
 ## Historia De Usuario De Referencia
+
+Para la definición de la dificultad de las historias de Usuario se usó de referencia la HU02 que especifica el desarrollo y funcionamiento de un formulario de jugadores para que el administrados o capitán de equipo los pueda inscribir.
+
 | **HU** | HU02 |
 | --- | --- |
 | **Nombre** | Formulario de jugadores | 
