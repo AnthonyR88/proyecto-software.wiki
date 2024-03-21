@@ -15,17 +15,16 @@
 | HU13 | Actualización De Estadios | 5 |
 | HU14 | Eliminación De Estadios | 3 |
 
-
-
-
-
-
-
-
-
-
-
-
+## Historia De Usuario De Referencia
+| **HU** | HU02 |
+| **Nombre** | Formulario de jugadores | 
+| **Diseño** | Para el diseño de la pantalla web se tiene un tiempo estimado de 2 días. |
+| **Implementación** | Para la implementación en código de página Web se tiene un tiempo estimando de 3 días. |
+| **Modelo Relacional** | Para el diseño y aplicación del modelo relacional en la base de datos se tiene un tiempo estimado de 3 días. |
+| **Back-End** | Para el desarrollo del Back-End con sus respectivas validaciones se tiene un tiempo estimando de 5 días. |
+| **Pruebas Funcionales** | Para el desarrollo y prueba del set de pruebas funcionales se tiene un tiempo estimado de 3 días. |
+| **Despliegue** | Para el despliegue de esta historia de usuario se tiene un tiempo estimado de 1 día. |
+| **Dificultad** | 8 |
 
 
 
