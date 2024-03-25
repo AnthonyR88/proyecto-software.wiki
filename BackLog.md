@@ -2,10 +2,10 @@ Por medio de este [Link](https://ucentraleduco-my.sharepoint.com/:x:/g/personal/
 
 | ** Prioridad** | **ID** | **Nombre** | **PHU** | **Sprint 1** | **Sprint 2** | **Sprint 3** | **Sprint 4** |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | HU01 | Menú De Inicio | 3 | | | | |
-| 2 | HU02 | Formulario de jugadores | 8 | | | | |
-| 3 | HU03 | Inicio De Sesión | 5 | | | | |
-| 4 | HU04 | Finalización De Sesión Abierta | 1 | | | | |
+| 1 | HU01 | Menú De Inicio | 3 | X | | | |
+| 2 | HU02 | Formulario de jugadores | 8 | X | | | |
+| 3 | HU03 | Inicio De Sesión | 5 | X | | | |
+| 4 | HU04 | Finalización De Sesión Abierta | 1 | X | | | |
 | 5 | HU05 | Tabla De Posiciones | 13 | | | | |
 | 6 | HU06 | Lista De Partidos | 5 | | | | |
 | 7 | HU07 | Proceso De Campeonato | 21 | | | | |
