@@ -6,14 +6,14 @@ Por medio de este [Link](https://ucentraleduco-my.sharepoint.com/:x:/g/personal/
 | 2 | HU02 | Formulario de jugadores | 8 | X | | | |
 | 3 | HU03 | Inicio De Sesión | 5 | X | | | |
 | 4 | HU04 | Finalización De Sesión Abierta | 1 | X | | | |
-| 5 | HU05 | Tabla De Posiciones | 13 | | | | |
-| 6 | HU06 | Lista De Partidos | 5 | | | | |
-| 7 | HU07 | Proceso De Campeonato | 21 | | | | |
-| 8 | HU08 | Datos De Partidos | 8 | | | | |
-| 9 | HU09 | Creación De Equipos | 8 | | | | |
+| 5 | HU05 | Tabla De Posiciones | 13 | | | | X |
+| 6 | HU06 | Lista De Partidos | 5 | | | | X |
+| 7 | HU07 | Proceso De Campeonato | 21 | | | X | |
+| 8 | HU08 | Datos De Partidos | 8 | | | X | |
+| 9 | HU09 | Creación De Equipos | 8 | | | X | |
 | 10 | HU10 | Actualización De Equipos | 5 | | X | | |
 | 11 | HU11 | Inactivación De Equipos | 3 | | X | | |
-| 12 | HU12 | Creación De Estadios | 8 | | | | |
+| 12 | HU12 | Creación De Estadios | 8 | | | X | |
 | 13 | HU13 | Actualización De Estadios | 5 | | X | | |
 | 14 | HU14 | Eliminación De Estadios | 3 | | X | | |
 
