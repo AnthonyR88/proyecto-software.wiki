@@ -24,6 +24,9 @@
 
 ![image](https://github.com/AnthonyR88/proyecto-software/assets/107660153/5ca1a079-8162-4077-83d3-f60dec1cfd1d)
 
-Imagen tomada de este [Link](https://www.babelgroup.com/es/Media/Blog/Abril-2021/Cinco-Git-Workflows-para-mejores-proyectos)
+Imagen tomada de este [Link](https://www.babelgroup.com/es/Media/Blog/Abril-2021/Cinco-Git-Workflows-para-mejores-proyectos).
 
 ### Acuerdos:
+| **Acción** | **Quién** | **Cúando** | **Dónde** |
+| --- | --- | --- | --- |
+| Commit en "feature/funcionhu01" | *Por Definir | Actualizar la rama "feature/funcionhu01" que corresponde al desarrollo de la historia de usuario HU01, se marcará con "Commit Rama feature/funcionhu0XX" más una descripción del commit. | proyecto-software - feature/funcionhu01 |
