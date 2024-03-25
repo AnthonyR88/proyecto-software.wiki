@@ -27,8 +27,9 @@
 Imagen tomada de este [Link](https://www.babelgroup.com/es/Media/Blog/Abril-2021/Cinco-Git-Workflows-para-mejores-proyectos).
 
 ### Acuerdos:
-| **Acción** | **Quién** | **Cúando** | **Dónde** |
+| **Acción** | **Quién** | **Cuándo** | **Dónde** |
 | --- | --- | --- | --- |
+| Inicio Desarrollo De HU | Desarrolladores | Cada vez que se vaya a iniciar una nueva HU se debe descargar el main actualizado (pull) | proyecto-software - feature/funcionhuXX |
 | Commit en "feature/funcionhu01" | *Por Definir | Actualizar la rama "feature/funcionhu01" que corresponde al desarrollo de la historia de usuario HU01, se marcará con "Commit Rama feature/funcionhu0XX" más una descripción del commit. | proyecto-software - feature/funcionhu01 |
 | Commit en "feature/funcionhu02" | *Por Definir | Actualizar la rama "feature/funcionhu02" que corresponde al desarrollo de la historia de usuario HU02, se marcará con "Commit Rama feature/funcionhu0XX" más una descripción del commit. | proyecto-software - feature/funcionhu02 |
 | Commit en "feature/funcionhu03" | *Por Definir | Actualizar la rama "feature/funcionhu03" que corresponde al desarrollo de la historia de usuario HU03, se marcará con "Commit Rama feature/funcionhu0XX" más una descripción del commit. | proyecto-software - feature/funcionhu03 |
@@ -43,3 +44,7 @@ Imagen tomada de este [Link](https://www.babelgroup.com/es/Media/Blog/Abril-2021
 | Commit en "feature/funcionhu12" | *Por Definir | Actualizar la rama "feature/funcionhu12" que corresponde al desarrollo de la historia de usuario HU12, se marcará con "Commit Rama feature/funcionhu0XX" más una descripción del commit. | proyecto-software - feature/funcionhu12 |
 | Commit en "feature/funcionhu13" | *Por Definir | Actualizar la rama "feature/funcionhu13" que corresponde al desarrollo de la historia de usuario HU13, se marcará con "Commit Rama feature/funcionhu0XX" más una descripción del commit. | proyecto-software - feature/funcionhu13 |
 | Commit en "feature/funcionhu14" | *Por Definir | Actualizar la rama "feature/funcionhu14" que corresponde al desarrollo de la historia de usuario HU14, se marcará con "Commit Rama feature/funcionhu0XX" más una descripción del commit. | proyecto-software - feature/funcionhu14 |
+| Merge main | Desarrolladores | Cada vez que se termine el desarrollo de una HU se debe avisar al otro desarrollador y revisar cuidosamente el desarrollo hecho antes de realizar el merge| proyecto-software - main |
+| Conflictos features | Desarrolladores | En caso de conflictos al realizar commit y merge (pipeline), se resuelve local y se realiza un nuevo commit CONFLICTO merge | feature/* |
+| Resolver bug | Desarrolladores | Realizar checkout a nueva branch basado en develop para resolver bugs | bugfix/* |
+| Resolver bug en main | Desarrolladores | Realizar checkout a nueva branch basado en main para resolver bugs | hotfix/* |
