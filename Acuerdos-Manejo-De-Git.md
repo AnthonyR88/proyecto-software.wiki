@@ -22,6 +22,8 @@
 | feature/funcionhu13 | Rama feature que contiene la implementación de la historia de usuario HU13 - Actualización De Estadios |
 | feature/funcionhu14 | Rama feature que contiene la implementación de la historia de usuario HU14 - Eliminación De Estadios |
 
-!https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.babelgroup.com%2Fes%2FMedia%2FBlog%2FAbril-2021%2FCinco-Git-Workflows-para-mejores-proyectos&psig=AOvVaw02eUcy5PwJ46qFI-Xb-DS8&ust=1711492259221000&source=images&cd=vfe&opi=89978449&ved=0CBQQjhxqFwoTCJj5zt67kIUDFQAAAAAdAAAAABAD
+![image](https://github.com/AnthonyR88/proyecto-software/assets/107660153/5ca1a079-8162-4077-83d3-f60dec1cfd1d)
+
+Imagen tomada de este [Link](https://www.babelgroup.com/es/Media/Blog/Abril-2021/Cinco-Git-Workflows-para-mejores-proyectos)
 
 ### Acuerdos:
