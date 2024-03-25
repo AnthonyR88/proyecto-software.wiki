@@ -1,21 +1,21 @@
 Por medio de este [Link](https://ucentraleduco-my.sharepoint.com/:x:/g/personal/aruizc6_ucentral_edu_co/EQWUnILlOeJEnlWCnny8-zABJwCocZqOz2K5mX8YjPZuFQ) se puede ingresar al documento Excel que tiene el detalle de las especificaciones de tiempo de desarrollo de las historias de usuario.
 
-| **HU** | **Nombre** | **Dificultad** |
-| --- | --- | --- |
-| HU01 | Menú De Inicio | 3 |
-| HU02 | Formulario de jugadores | 8 |
-| HU03 | Inicio De Sesión | 5 |
-| HU04 | Finalización De Sesión Abierta | 1 |
-| HU05 | Tabla De Posiciones | 13 |
-| HU06 | Lista De Partidos | 5 |
-| HU07 | Proceso De Campeonato | 21 |
-| HU08 | Datos De Partidos | 8 |
-| HU09 | Creación De Equipos | 8 |
-| HU10 | Actualización De Equipos | 5 |
-| HU11 | Inactivación De Equipos | 3 |
-| HU12 | Creación De Estadios | 8 |
-| HU13 | Actualización De Estadios | 5 |
-| HU14 | Eliminación De Estadios | 3 |
+| ** Prioridad** | **ID** | **Nombre** | **PHU** | **Sprint 1** | **Sprint 2** | **Sprint 3** | **Sprint 4** |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | HU01 | Menú De Inicio | 3 | | | | |
+| 2 | HU02 | Formulario de jugadores | 8 | | | | |
+| 3 | HU03 | Inicio De Sesión | 5 | | | | |
+| 4 | HU04 | Finalización De Sesión Abierta | 1 | | | | |
+| 5 | HU05 | Tabla De Posiciones | 13 | | | | |
+| 6 | HU06 | Lista De Partidos | 5 | | | | |
+| 7 | HU07 | Proceso De Campeonato | 21 | | | | |
+| 8 | HU08 | Datos De Partidos | 8 | | | | |
+| 9 | HU09 | Creación De Equipos | 8 | | | | |
+| 10 | HU10 | Actualización De Equipos | 5 | | | | |
+| 11 | HU11 | Inactivación De Equipos | 3 | | | | |
+| 12 | HU12 | Creación De Estadios | 8 | | | | |
+| 13 | HU13 | Actualización De Estadios | 5 | | | | |
+| 14 | HU14 | Eliminación De Estadios | 3 | | | | |
 
 ## Historia De Usuario De Referencia
 
