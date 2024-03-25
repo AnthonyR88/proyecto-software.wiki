@@ -11,11 +11,11 @@ Por medio de este [Link](https://ucentraleduco-my.sharepoint.com/:x:/g/personal/
 | 7 | HU07 | Proceso De Campeonato | 21 | | | | |
 | 8 | HU08 | Datos De Partidos | 8 | | | | |
 | 9 | HU09 | Creación De Equipos | 8 | | | | |
-| 10 | HU10 | Actualización De Equipos | 5 | | | | |
-| 11 | HU11 | Inactivación De Equipos | 3 | | | | |
+| 10 | HU10 | Actualización De Equipos | 5 | | X | | |
+| 11 | HU11 | Inactivación De Equipos | 3 | | X | | |
 | 12 | HU12 | Creación De Estadios | 8 | | | | |
-| 13 | HU13 | Actualización De Estadios | 5 | | | | |
-| 14 | HU14 | Eliminación De Estadios | 3 | | | | |
+| 13 | HU13 | Actualización De Estadios | 5 | | X | | |
+| 14 | HU14 | Eliminación De Estadios | 3 | | X | | |
 
 ## Historia De Usuario De Referencia
 
