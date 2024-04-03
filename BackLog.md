@@ -1,4 +1,4 @@
-Por medio de este [Link](https://ucentraleduco-my.sharepoint.com/:x:/g/personal/aruizc6_ucentral_edu_co/EQWUnILlOeJEnlWCnny8-zABJwCocZqOz2K5mX8YjPZuFQ) se puede ingresar al documento Excel que tiene el detalle de las especificaciones de tiempo de desarrollo de las historias de usuario.
+Por medio de este [Link](https://ucentraleduco-my.sharepoint.com/:x:/g/personal/aruizc6_ucentral_edu_co/EQWUnILlOeJEnlWCnny8-zABNnPEq11INX8_2dmQnLieNQ?e=bcPHKz) se puede ingresar al documento Excel que tiene el detalle de las especificaciones de tiempo de desarrollo de las historias de usuario.
 
 | ** Prioridad** | **ID** | **Nombre** | **PHU** | **Sprint 1** | **Sprint 2** | **Sprint 3** | **Sprint 4** |
 | --- | --- | --- | --- | --- | --- | --- | --- |
