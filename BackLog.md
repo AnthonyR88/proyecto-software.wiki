@@ -13,7 +13,7 @@ Por medio de este [Link](https://ucentraleduco-my.sharepoint.com/:x:/g/personal/
 | 9 | HU09 | Creación De Equipos | 8 | X | | | |
 | 10 | HU10 | Actualización De Equipos | 5 | | X | | |
 | 11 | HU11 | Inactivación De Equipos | 3 | | X | | |
-| 12 | HU12 | Creación De Estadios | 8 | | | X | |
+| 12 | HU12 | Creación De Estadios | 8 | X | | | |
 | 13 | HU13 | Actualización De Estadios | 5 | | X | | |
 | 14 | HU14 | Eliminación De Estadios | 3 | | X | | |
 
