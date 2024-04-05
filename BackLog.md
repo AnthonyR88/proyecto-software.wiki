@@ -5,7 +5,7 @@ Por medio de este [Link](https://ucentraleduco-my.sharepoint.com/:x:/g/personal/
 | 1 | HU01 | Menú De Inicio | 3 | X | | | |
 | 2 | HU02 | Formulario de jugadores | 8 | | X | | |
 | 3 | HU03 | Inicio De Sesión | 5 | X | | | |
-| 4 | HU04 | Finalización De Sesión Abierta | 1 | X | | | |
+| 4 | HU04 | Finalización De Sesión Abierta | 1 | | X | | |
 | 5 | HU05 | Tabla De Posiciones | 13 | | | | X |
 | 6 | HU06 | Lista De Partidos | 5 | | | | X |
 | 7 | HU07 | Proceso De Campeonato | 21 | | | X | |
