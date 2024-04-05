@@ -12,6 +12,9 @@
 - [Acuerdos Manejo De Git](https://github.com/AnthonyR88/proyecto-software/wiki/Acuerdos-Manejo-De-Git)
 
 ----
+#### Sprints
+- [Sprint 1](https://github.com/AnthonyR88/proyecto-software/wiki/Dailys-Sprint-1)
+----
 #### Diseño UML de la solución
 
 - [Diseño UML de la solución](#Diseño-UML-de-la-solucion)
