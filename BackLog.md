@@ -10,7 +10,7 @@ Por medio de este [Link](https://ucentraleduco-my.sharepoint.com/:x:/g/personal/
 | 6 | HU06 | Lista De Partidos | 5 | | | | X |
 | 7 | HU07 | Proceso De Campeonato | 21 | | | X | |
 | 8 | HU08 | Datos De Partidos | 8 | | | X | |
-| 9 | HU09 | Creación De Equipos | 8 | | X | | |
+| 9 | HU09 | Creación De Equipos | 8 | X | | | |
 | 10 | HU10 | Actualización De Equipos | 5 | | X | | |
 | 11 | HU11 | Inactivación De Equipos | 3 | | X | | |
 | 12 | HU12 | Creación De Estadios | 8 | | | X | |
