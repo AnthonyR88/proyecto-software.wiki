@@ -13,10 +13,10 @@
 
 ----
 #### Sprints
-- [Dailys Sprint 1](https://github.com/AnthonyR88/proyecto-software/wiki/Dailys-Sprint-1)
-- Dailys Sprint 2
-- Dailys Sprint 3
-- Dailys Sprint 4
+- [Sprint 1](https://github.com/AnthonyR88/proyecto-software/wiki/Dailys-Sprint-1)
+- Sprint 2
+- Sprint 3
+- Sprint 4
 
 ----
 #### Diseño UML de la solución
