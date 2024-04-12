@@ -1,4 +1,4 @@
-A continuación se presentan los Dailiy´s realizados hasta la fecha para el sprint 1.
+A continuación se presentan los Dailiys realizados hasta la fecha para el sprint 1.
 
 | N° | Fecha | Hora | Medio Reunión | Evidencia |
 | --- | --- | --- | --- | --- |
