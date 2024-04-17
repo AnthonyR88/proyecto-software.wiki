@@ -1,0 +1,14 @@
+A continuación se presentan los Dailys realizados para el Sprint 1.
+
+| N° | Fecha | Hora Reunión |Medio Reunión |  Evidencia |
+| --- | --- | --- | --- | --- |
+| 1 | 04/04/2024 | 20:00 Horas | Presencial En Clase | [Link Evidencia](https://ucentraleduco-my.sharepoint.com/:w:/g/personal/aruizc6_ucentral_edu_co/EVTzW2CIeFpPq-c5l8iuSWQBLKgTjGRXo7JS7APbsqcV1w) |
+| 2 | 06/04/2024 | 12:00 Horas | Remoto Por Meet | [Link Evidencia](https://ucentraleduco-my.sharepoint.com/:w:/g/personal/aruizc6_ucentral_edu_co/EWH_FrESLLpIuR88_1_uqn8BRCVp20sUlyv7OLYY52vrPw) |
+| 3 | 08/04/2024 | 20:00 Horas | Presencial En Clase | [Link Evidencia](https://ucentraleduco-my.sharepoint.com/:w:/g/personal/aruizc6_ucentral_edu_co/EUGJgWsNWWNFis9xgxqhPBMBawRtvu43UPSRjDD6Mvh4nw) |
+| 4 | 10/04/2024 | 20:00 Horas | Presencial En Clase | [Link Evidencia](https://ucentraleduco-my.sharepoint.com/:w:/g/personal/aruizc6_ucentral_edu_co/EWAz-kdANcFJvc07OZ5mCUUB2IyCUXTqg5-K7cq0TIVGlg) |
+| 5 | 12/04/2024 | 12:00 Horas | *None | [Link Evidencia]() |
+| 6 | 14/04/2024 | 12:00 Horas | *None | Link Evidencia() |
+| 7 | 16/04/2024 | 00:00 Horas | *None | Link Evidencia() |
+| 8 | 18/04/2024 | 00:00 Horas | *None | Link Evidencia() |
+| 9 | 20/04/2024 | 00:00 Horas | *None | Link Evidencia() |
+| 10 | 22/04/2024 | 00:00 Horas | *None | Link Evidencia() |
