@@ -17,6 +17,26 @@ Por medio de este [Link](https://ucentraleduco-my.sharepoint.com/:x:/g/personal/
 | 13 | HU13 | Actualización De Estadios | 5 | | X | | |
 | 14 | HU14 | Eliminación De Estadios | 3 | | X | | |
 
+## Asignaciones De Historias De Usuario
+A continuación se detallan los desarrolladores asignados para cada una de las historias de usuario:
+
+| **ID** | **Nombre** | **PHU** | **Desarrollador** |
+| --- | --- | --- | --- |
+| HU01 | Menú De Inicio | 3 | @AnthonyR88 |
+| HU02 | Formulario de jugadores | 8 | |
+| HU03 | Inicio De Sesión | 5 | @AnthonyR88 |
+| HU04 | Finalización De Sesión Abierta | 1 | |
+| HU05 | Tabla De Posiciones | 13 | |
+| HU06 | Lista De Partidos | 5 | |
+| HU07 | Proceso De Campeonato | 21 | |
+| HU08 | Datos De Partidos | 8 | |
+| HU09 | Creación De Equipos | 8 | @Vanegasv |
+| HU10 | Actualización De Equipos | 5 | |
+| HU11 | Inactivación De Equipos | 3 | |
+| HU12 | Creación De Estadios | 8 | @Vanegasv |
+| HU13 | Actualización De Estadios | 5 | |
+| HU14 | Eliminación De Estadios | 3 | |
+
 ## Historia De Usuario De Referencia
 
 Para la definición de la dificultad de las historias de Usuario se usó de referencia la HU02 que especifica el desarrollo y funcionamiento de un formulario de jugadores para que el administrados o capitán de equipo los pueda inscribir.
