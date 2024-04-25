@@ -8,7 +8,7 @@ A continuación se presentan los Dailys realizados para el Sprint 1.
 | 4 | 10/04/2024 | 20:00 Horas | Presencial En Clase | [Link Evidencia](https://ucentraleduco-my.sharepoint.com/:w:/g/personal/aruizc6_ucentral_edu_co/EWAz-kdANcFJvc07OZ5mCUUB2IyCUXTqg5-K7cq0TIVGlg) |
 | 5 | 12/04/2024 | 12:00 Horas | No Hubo | [Link Evidencia](https://ucentraleduco-my.sharepoint.com/:w:/g/personal/aruizc6_ucentral_edu_co/EZJuih3cX_hAvs_0c-tPmAcBS61quXO7gzLpbdaU8vOlFA?e=w2G9dY) |
 | 6 | 14/04/2024 | 12:00 Horas | Remoto Por Meet | [Link Evidencia](https://ucentraleduco-my.sharepoint.com/:w:/g/personal/aruizc6_ucentral_edu_co/EaMylQKelwlGqhqFDoS3OYgB4zTOnzpPdrvRUyYVwMeUmw?e=FjNUaU) |
-| 7 | 16/04/2024 | 00:00 Horas | *None | Link Evidencia() |
-| 8 | 18/04/2024 | 00:00 Horas | *None | Link Evidencia() |
-| 9 | 20/04/2024 | 00:00 Horas | *None | Link Evidencia() |
-| 10 | 22/04/2024 | 00:00 Horas | *None | Link Evidencia() |
+| 7 | 16/04/2024 | 20:00 Horas | Presencial En Clase | Link Evidencia() |
+| 8 | 18/04/2024 | 12:00 Horas | No Hubo | Link Evidencia() |
+| 9 | 20/04/2024 | 12:00 Horas | Remoto Por Meet | Link Evidencia() |
+| 10 | 22/04/2024 | 20:00 Horas | Presencial En Clase | Link Evidencia() |
