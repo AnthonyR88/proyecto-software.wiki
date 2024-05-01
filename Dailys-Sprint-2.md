@@ -6,3 +6,5 @@ A continuación se presentan los Dailys realizados para el Sprint 1.
 | 2 | 00/04/2024 | 00:00 Horas | *None | Link Evidencia() |
 
 ## Planning
+
+En el siguiente [Link]() se visualizará el documento con el Planning para este sprint.
