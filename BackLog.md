@@ -31,11 +31,11 @@ A continuación se detallan los desarrolladores asignados para cada una de las h
 | HU07 | Proceso De Campeonato | 21 | |
 | HU08 | Datos De Partidos | 8 | |
 | HU09 | Creación De Equipos | 8 | @Vanegasv |
-| HU10 | Actualización De Equipos | 5 | |
-| HU11 | Inactivación De Equipos | 3 | |
+| HU10 | Actualización De Equipos | 5 | @Vanegasv |
+| HU11 | Inactivación De Equipos | 3 | @Vanegasv |
 | HU12 | Creación De Estadios | 8 | @Vanegasv |
-| HU13 | Actualización De Estadios | 5 | |
-| HU14 | Eliminación De Estadios | 3 | |
+| HU13 | Actualización De Estadios | 5 | @AnthonyR88 |
+| HU14 | Eliminación De Estadios | 3 | @AnthonyR88 |
 
 ## Historia De Usuario De Referencia
 
