@@ -3,7 +3,14 @@ A continuación se presentan los Dailys realizados para el Sprint 1.
 | N° | Fecha | Hora Reunión |Medio Reunión |  Evidencia |
 | --- | --- | --- | --- | --- |
 | 1 | 30/04/2024 | 20:00 Horas | Presencial En Clase | [Link Evidencia](https://ucentraleduco-my.sharepoint.com/:w:/g/personal/aruizc6_ucentral_edu_co/Ea5hWz43flJLqh47b2MrJA4B5wv9EuwRutxiN3r6B_5gng?e=jycS83) |
-| 2 | 00/04/2024 | 00:00 Horas | *None | Link Evidencia() |
+| 2 | 02/05/2024 | 20:00 Horas | Presencial En Clase | Link Evidencia() |
+| 3 | 04/05/2024 | 00:00 Horas | *None | Link Evidencia() |
+| 4 | 06/05/2024 | 00:00 Horas | *None | Link Evidencia() |
+| 5 | 08/05/2024 | 00:00 Horas | *None | Link Evidencia() |
+| 6 | 10/05/2024 | 00:00 Horas | *None | Link Evidencia() |
+| 7 | 12/05/2024 | 00:00 Horas | *None | Link Evidencia() |
+| 8 | 14/05/2024 | 00:00 Horas | *None | Link Evidencia() |
+| 9 | 16/05/2024 | 00:00 Horas | *None | Link Evidencia() |
 
 ## Planning
 
