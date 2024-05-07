@@ -5,7 +5,7 @@ A continuación se presentan los Dailys realizados para el Sprint 1.
 | 1 | 30/04/2024 | 20:00 Horas | Presencial En Clase | [Link Evidencia](https://ucentraleduco-my.sharepoint.com/:w:/g/personal/aruizc6_ucentral_edu_co/Ea5hWz43flJLqh47b2MrJA4B5wv9EuwRutxiN3r6B_5gng?e=jycS83) |
 | 2 | 02/05/2024 | 20:00 Horas | Presencial En Clase | [Link Evidencia](https://ucentraleduco-my.sharepoint.com/:w:/g/personal/aruizc6_ucentral_edu_co/EZldl4rnb2pNp5fraIYo3Z0BFJBOxYOHqlqnfeTD2XGj5w?e=MlhPYI) |
 | 3 | 04/05/2024 | 00:00 Horas | No Hubo | [Link Evidencia](https://ucentraleduco-my.sharepoint.com/:w:/g/personal/aruizc6_ucentral_edu_co/ERfPCbtx1KNKp7jqgH3cefYBvLvzKrxEf1fseXhYL9RiGw?e=nOR3YG) |
-| 4 | 06/05/2024 | 00:00 Horas | *None | Link Evidencia() |
+| 4 | 06/05/2024 | 20:00 Horas | Presencial En Clase | Link Evidencia() |
 | 5 | 08/05/2024 | 00:00 Horas | *None | Link Evidencia() |
 | 6 | 10/05/2024 | 00:00 Horas | *None | Link Evidencia() |
 | 7 | 12/05/2024 | 00:00 Horas | *None | Link Evidencia() |
