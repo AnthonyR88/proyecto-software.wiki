@@ -26,8 +26,8 @@ A continuación se detallan los desarrolladores asignados para cada una de las h
 | HU02 | Formulario de jugadores | 8 | @Vanegasv |
 | HU03 | Inicio De Sesión | 5 | @AnthonyR88 |
 | HU04 | Finalización De Sesión Abierta | 1 | @AnthonyR88 |
-| HU05 | Tabla De Posiciones | 13 | |
-| HU06 | Lista De Partidos | 5 | |
+| HU05 | Tabla De Posiciones | 13 | @AnthonyR88 |
+| HU06 | Lista De Partidos | 5 | @Vanegasv |
 | HU07 | Proceso De Campeonato | 21 | @AnthonyR88 |
 | HU08 | Datos De Partidos | 8 | @Vanegasv |
 | HU09 | Creación De Equipos | 8 | @Vanegasv |
