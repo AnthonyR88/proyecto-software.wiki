@@ -10,7 +10,7 @@ A continuación se presentan los Dailys realizados para el Sprint 1.
 | 6 | 10/05/2024 | 14:00 Horas | Virtual Por Meet | [Link Evidencia](https://ucentraleduco-my.sharepoint.com/:w:/g/personal/aruizc6_ucentral_edu_co/EV8rAUthuEdGgoFmDvy-1KsBk63EIIjLcRALn93Tna3oaQ?e=9V0cbc) |
 | 7 | 12/05/2024 | 16:00 Horas | Virtual Por Meet | [Link Evidencia](https://ucentraleduco-my.sharepoint.com/:w:/g/personal/aruizc6_ucentral_edu_co/EUARta2QcE1JqHBzmrDqHMkB3Qu2-rAd-KAK2jSjbNQxpg?e=iVcgxt) |
 | 8 | 14/05/2024 | 20:00 Horas | Presencial En Clase | [Link Evidencia](https://ucentraleduco-my.sharepoint.com/:w:/g/personal/aruizc6_ucentral_edu_co/EbYqf2xz-U5Esw32INJ3TO8BWz5lBsLR7i6Ix8mQVxDq0w?e=ErU1ev) |
-| 9 | 16/05/2024 | 00:00 Horas | *None | Link Evidencia() |
+| 9 | 16/05/2024 | 00:00 Horas | *None | [Link Evidencia](https://ucentraleduco-my.sharepoint.com/:w:/g/personal/aruizc6_ucentral_edu_co/Eb4n_8VyXp9Bq8nViAfm3FABgah7D2w5KM0TLYo7BounhA?e=byhAEb) |
 
 ## Planning
 
